@@ -18,7 +18,7 @@ final colorexample = frostcolor.frostColor( hex: '#000000');
 final stringexample = frostcolor.frostSTRColor( hex: '#000000');
 ```
 
-## Fast FrostColor
+## FastFrostColor
 
 Hex code checks are not provided. There are no controls for fast operation.
 
@@ -31,7 +31,7 @@ final colorexample = frostcolor.ffColor( hex: '#000000')
 
 ```
 
-## Direct FrostColor
+## DirectFrostColor
 
 It lets you convert directly by making a call without using a function.
 
@@ -57,7 +57,7 @@ final colorexample = context.frostColor( hex: '#000000');
 
 ```
 
-### Fast FrostColor
+### FastFrostColor
 
 ```dart
 import 'package:frostcolor/frostcolor.dart';
