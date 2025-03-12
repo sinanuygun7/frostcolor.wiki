@@ -2,9 +2,15 @@
 
 [Home](./Home)
 
+***
+
 [Introduction](./Introduction)
 
+***
+
 [Installation](./Installation)
+
+***
 
 [Usage](./Usage)
 
@@ -19,7 +25,7 @@
 > [Direct FrostColor](./Usage/DirectFrostColor)
 
 
-[Extension](./Usage/Extension)
+> [Extension](./Usage/Extension)
 
 
 > > [Extension FrostColor](./Usage/Extension/FrostColor)
